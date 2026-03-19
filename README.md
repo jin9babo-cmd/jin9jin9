@@ -72,3 +72,13 @@ Excel 파일에 아래 컬럼이 있으면 정확한 분석이 가능합니다.
 - `본부` 또는 `department`
 
 컬럼명이 달라도 자동 추정 로직으로 일부 동작하지만, 위 컬럼 사용을 권장합니다.
+
+
+## 추가 데모: 멀티 에이전트 연예인 사진 탐색 웹앱
+
+브라우저에서 바로 실행 가능한 단일 HTML 데모 파일 `index.html`이 포함되어 있습니다.
+
+- 실행: 파일 탐색기에서 `index.html`을 열거나, 간단한 정적 서버로 서빙
+- 특징: 프로필 확인 → 이미지 검색 → 카테고리별 부분 재검색 흐름 지원
+- 구조: `CoordinatorAgent`, `ProfileAgent`, `ImageQueryAgent`, `ImageRetrievalAgent`, `RegenerationAgent`
+- 현재는 mock 데이터 기반이며, 추후 이미지 검색 API 연결 지점이 코드에 TODO로 분리되어 있습니다.
